@@ -1,0 +1,13 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Verify TypeScript compilation and fast-check PBT suite on AgentStop",
+      "trigger": "AgentStop",
+      "action": {
+        "type": "command",
+        "command": "npm run verify"
+      }
+    }
+  ]
+}

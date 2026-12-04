@@ -1,0 +1,14 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Validate JSON syntax on save",
+      "trigger": "FileSave",
+      "filePattern": "**/*.json",
+      "action": {
+        "type": "command",
+        "command": "node -e \"JSON.parse(require('fs').readFileSync(process.argv[1],'utf8'))\" \"${file}\""
+      }
+    }
+  ]
+}
